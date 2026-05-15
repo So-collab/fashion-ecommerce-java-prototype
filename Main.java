@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-// Main class for the E-Commerce Fashion Platform prototype
+// // Main class for the Trendora – Smart Fashion E-Commerce Platform prototype
 public class Main {
 
     private static final Scanner scanner = new Scanner(System.in);
@@ -56,7 +56,7 @@ public class Main {
 
         while (running) {
             System.out.println("\n==========================================");
-            System.out.println(" E-Commerce Fashion Platform Prototype");
+            System.out.println(" Trendora – Smart Fashion E-Commerce Platform Prototype");
             System.out.println("==========================================");
             System.out.println("1. Customer Login");
             System.out.println("2. Seller Login");
@@ -74,7 +74,7 @@ public class Main {
                     break;
                 case "3":
                     running = false;
-                    System.out.println("Thank you for using the E-Commerce Fashion Platform prototype.");
+                    System.out.println("Thank you for using the Trendora – Smart Fashion E-Commerce Platform prototype.");
                     break;
                 default:
                     System.out.println("Invalid option. Please select a valid menu option.");
