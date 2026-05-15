@@ -1,6 +1,6 @@
-# E-Commerce Fashion Platform Prototype
+# Trendora – Smart Fashion E-Commerce Platform Prototype
 
-This project is a Java console-based prototype for an E-Commerce Fashion Platform developed for a Software Engineering assignment.
+This project is a Java console-based prototype for Trendora – Smart Fashion E-Commerce Platform, developed for a Software Engineering assignment.
 
 ## Project Overview
 
@@ -49,4 +49,5 @@ Compile the Java file:
 
 ```bash
 javac Main.java
+java Main
 
